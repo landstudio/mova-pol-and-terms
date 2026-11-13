@@ -1,0 +1,179 @@
+/* Mesmo visual das páginas /politicas e /termos do mova-web. */
+
+@font-face {
+  font-family: "Tanker";
+  src: url("/assets/fonts/Tanker-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #060606;
+  --white: #ffffff;
+  --text: #a3a3a3;
+  --text-strong: #d4d4d4;
+  --text-muted: #737373;
+  --border: #404040;
+  --border-soft: #262626;
+  --rule: rgba(61, 61, 61, 0.3);
+  --quote: #5c5c5c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--white);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  overflow-wrap: break-word;
+}
+
+main,
+footer {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+h1 {
+  font-family: "Tanker", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  margin: 0 0 2rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1rem;
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-strong);
+  margin: 1.5rem 0 0.5rem;
+}
+
+p,
+li {
+  font-size: 0.875rem;
+  line-height: 1.75rem;
+  color: var(--text);
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+ul,
+ol {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+li + li {
+  margin-top: 0.25rem;
+}
+
+strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+em {
+  color: var(--text-muted);
+}
+
+a {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2rem 0;
+}
+
+blockquote {
+  border-left: 2px solid var(--quote);
+  padding-left: 1rem;
+  margin: 1rem 0;
+  font-style: italic;
+}
+
+blockquote p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  vertical-align: top;
+}
+
+th {
+  color: var(--white);
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+}
+
+td {
+  color: var(--text);
+  line-height: 1.5rem;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8125rem;
+}
+
+footer a {
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  main {
+    padding: 3rem 1rem;
+  }
+
+  footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
