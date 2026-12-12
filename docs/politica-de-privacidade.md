@@ -15,12 +15,11 @@ Ao usar o Mova, você declara ter lido esta Política. Quando o tratamento depen
 - **Conta**: cadastro individual criado para acessar o Mova.
 - **Dados Pessoais**: qualquer informação relacionada a uma pessoa identificada ou identificável.
 - **Dados Pessoais Sensíveis**: dados sobre saúde, vida física e características corporais, entre outros previstos no art. 5º, II, da LGPD.
-- **Dados de Uso**: informações geradas automaticamente quando você usa o app ou o site, como telas acessadas, recursos usados e eventos (por exemplo, instalação, cadastro concluído, início de teste grátis).
+- **Dados de Uso**: informações geradas automaticamente quando você usa o app, como telas acessadas, recursos usados e eventos (por exemplo, instalação, cadastro concluído, início de teste grátis).
 - **Identificador de Publicidade (IDFA)**: identificador aleatório fornecido pela Apple para fins de publicidade. Só é acessado se você autorizar o rastreamento no aviso de Transparência de Rastreamento de Apps (ATT).
 - **Identificador do Fornecedor (IDFV)**: identificador aleatório que a Apple atribui ao Mova no seu dispositivo, usado para análise e segurança.
 - **Rastreamento**: vincular dados coletados no Mova a dados de apps, sites ou propriedades de outras empresas, para publicidade ou mensuração de publicidade, conforme definido pela Apple.
 - **SDK**: kit de software de terceiros integrado ao app (por exemplo, o SDK da Meta ou o SDK do PostHog).
-- **Cookies e tecnologias semelhantes**: pequenos arquivos ou scripts armazenados no seu navegador quando você visita o site.
 - **Prestador de Serviços**: empresa que trata dados em nome da LAND TECNOLOGIA para operar o Mova.
 
 ## 2. Dados que coletamos
@@ -41,7 +40,7 @@ Esses dados são coletados apenas com o seu **consentimento específico** (art. 
 
 ### 2.3 Dados de uso (coletados automaticamente)
 
-- Interações com o app e o site: telas visitadas, botões e recursos usados, duração e frequência das sessões, etapas do onboarding concluídas.
+- Interações com o app: telas visitadas, botões e recursos usados, duração e frequência das sessões, etapas do onboarding concluídas.
 - Eventos: instalação, primeira abertura, cadastro concluído, onboarding concluído, visualização do paywall, início de teste grátis, assinatura, renovação e cancelamento.
 - Dados de diagnóstico: registros de falhas (crashes), desempenho e erros.
 - Data e hora de acesso.
@@ -56,7 +55,7 @@ O Mova **não grava sessões** (reproduções visuais das telas, toques e rolage
 
 - **IDFV** (Identificador do Fornecedor da Apple) e identificadores gerados pelo próprio app.
 - **IDFA** (Identificador de Publicidade da Apple), **somente se você autorizar** o rastreamento no aviso de ATT.
-- Modelo do aparelho, sistema operacional e versão, idioma, fuso horário, versão do app, navegador (no site).
+- Modelo do aparelho, sistema operacional e versão, idioma, fuso horário e versão do app.
 - Endereço IP e país ou região aproximada derivados dele. Não coletamos sua localização precisa (GPS).
 
 ### 2.5 Dados de compras e assinaturas
@@ -92,12 +91,12 @@ Não vendemos seus dados pessoais. Não tomamos decisões exclusivamente automat
 
 ## 4. Publicidade, mensuração e rastreamento
 
-Anunciamos o Mova em plataformas como Facebook e Instagram. Para saber quais anúncios funcionam, usamos o **SDK da Meta** no app e o **Pixel da Meta** no site (Meta Platforms, Inc. e Meta Platforms Ireland Ltd.).
+Anunciamos o Mova em plataformas como Facebook e Instagram. Para saber quais anúncios funcionam, usamos o **SDK da Meta** no app (Meta Platforms, Inc. e Meta Platforms Ireland Ltd.).
 
 ### 4.1 O que a Meta recebe
 
-- Eventos do app e do site: instalação, abertura, visita a páginas, cadastro concluído, onboarding concluído, início de teste grátis, assinaturas e compras (valor e moeda).
-- Informações do dispositivo e do navegador: modelo, sistema operacional, idioma, versão do app, endereço IP, IDFV e identificadores de cookie.
+- Eventos do app: instalação, abertura, cadastro concluído, onboarding concluído, início de teste grátis, assinaturas e compras (valor e moeda).
+- Informações do dispositivo: modelo, sistema operacional, idioma, versão do app, endereço IP e IDFV.
 - IDFA, **somente se você autorizar** o rastreamento no aviso de ATT.
 
 A Meta **não recebe** seus dados de saúde, fotos, medidas corporais, objetivos, treinos, nome, e-mail ou telefone.
@@ -106,7 +105,7 @@ A Meta **não recebe** seus dados de saúde, fotos, medidas corporais, objetivos
 
 - Medir quantas instalações, cadastros e assinaturas vieram de cada anúncio.
 - Otimizar a entrega dos nossos anúncios para pessoas com mais chance de se interessar pelo Mova.
-- Se você autorizar o rastreamento (ou aceitar cookies de publicidade no site): evitar mostrar anúncios de instalação a quem já tem o app e criar públicos semelhantes para anúncios.
+- Se você autorizar o rastreamento: evitar mostrar anúncios de instalação a quem já tem o app e criar públicos semelhantes para anúncios.
 
 A Meta trata esses dados também conforme a sua própria Política de Privacidade (facebook.com/privacy/policy).
 
@@ -132,28 +131,20 @@ Para usuários em estados americanos com leis de privacidade específicas (como 
 - **iPhone/iPad**: Ajustes > Privacidade e Segurança > Rastreamento. Você pode desativar o rastreamento para o Mova ou para todos os apps.
 - **Publicidade da Apple**: Ajustes > Privacidade e Segurança > Publicidade da Apple.
 - **Android**: Configurações > Google > Anúncios > Excluir ID de publicidade.
-- **Site**: pelo aviso de cookies ou pelo link "Preferências de cookies" no rodapé.
 - **Meta**: nas Preferências de anúncios da sua conta do Facebook ou Instagram, você controla como a Meta usa a sua atividade em outros apps e sites para mostrar anúncios.
 
-## 5. Cookies e tecnologias semelhantes no site
+## 5. Site
 
-| Tipo | Ferramenta | Para que serve | Precisa de consentimento |
-| --- | --- | --- | --- |
-| Essenciais | Mova (Vercel, Supabase) | Login, segurança e funcionamento do site | Não |
-| Análise | PostHog | Entender como as pessoas usam o site e melhorar páginas | Sim, na UE/EEE e no Reino Unido |
-| Publicidade | Pixel da Meta | Medir e otimizar anúncios do Mova | Sim |
-
-Na União Europeia, no Espaço Econômico Europeu e no Reino Unido, cookies de análise e publicidade só são ativados depois que você aceita no aviso de cookies. Você pode mudar sua escolha a qualquer momento pelo link "Preferências de cookies" no rodapé do site ou apagar cookies nas configurações do navegador.
+O site movaclub.app, onde ficam estes documentos, não usa cookies nem ferramentas de análise, publicidade ou rastreamento. A hospedagem (Vercel) registra dados técnicos de acesso, como endereço IP, data e hora, para segurança e funcionamento. Se isso mudar, esta Política será atualizada antes, e o que depender de consentimento só será ativado depois que você aceitar.
 
 ## 6. Bases legais
 
 | Finalidade | Base legal |
 | --- | --- |
 | Dados de saúde, fotos do corpo e análise por IA | Consentimento específico e destacado (LGPD art. 11, I; GDPR art. 9º, 2, a) |
-| Rastreamento, compartilhamento do IDFA e cookies de publicidade | Consentimento, pelo aviso de ATT ou de cookies (LGPD art. 7º, I; GDPR art. 6º, 1, a) |
+| Rastreamento e compartilhamento do IDFA | Consentimento, pelo aviso de ATT (LGPD art. 7º, I; GDPR art. 6º, 1, a) |
 | Conta, treinos e assinaturas | Execução de contrato (LGPD art. 7º, V; GDPR art. 6º, 1, b) |
 | Análise de uso no app (PostHog), mensuração agregada de anúncios, segurança e prevenção de fraude | Legítimo interesse (LGPD art. 7º, IX; GDPR art. 6º, 1, f) |
-| Cookies de análise no site para usuários da UE/EEE e Reino Unido | Consentimento (GDPR art. 6º, 1, a; Diretiva ePrivacy) |
 | Marketing por e-mail ou notificação | Consentimento ou legítimo interesse, sempre com opção de cancelar |
 | Registros fiscais e cumprimento de ordens | Obrigação legal (LGPD art. 7º, II; GDPR art. 6º, 1, c) |
 
@@ -172,7 +163,7 @@ Compartilhamos dados apenas com prestadores de serviços necessários para opera
 | Apple e Google | Lojas de apps, pagamentos, login, notificações e SKAdNetwork | Dados de compra, identificadores, dados técnicos |
 | RevenueCat | Gestão de assinaturas e testes grátis | Identificador da conta, dados de compra, IDFV, dados do dispositivo |
 | Stripe | Pagamentos fora das lojas de apps | Dados de pagamento e cobrança |
-| Meta Platforms | Mensuração e otimização de anúncios (seção 4) | Eventos do app e do site, dados do dispositivo, IDFV, cookies e IDFA (se autorizado) |
+| Meta Platforms | Mensuração e otimização de anúncios (seção 4) | Eventos do app, dados do dispositivo, IDFV e IDFA (se autorizado) |
 | Anthropic (Claude) | Análise de fotos e geração de treinos (seção 2.7) | Fotos do corpo e dados do perfil, somente com sua permissão |
 
 Também podemos compartilhar dados:
@@ -203,7 +194,7 @@ Alguns prestadores (como Supabase, Vercel, PostHog, Apple, Google, RevenueCat, S
 
 **Usuários no Espaço Econômico Europeu e no Reino Unido (GDPR)**: além dos direitos acima, você pode se opor ao tratamento baseado em legítimo interesse, pedir a limitação do tratamento e apresentar reclamação à autoridade de proteção de dados do seu país.
 
-**Usuários nos Estados Unidos (incluindo a Califórnia, CCPA/CPRA)**: você pode saber quais dados coletamos, pedir acesso, correção e exclusão, e não será discriminado por exercer esses direitos. Não vendemos dados pessoais. O uso de identificadores e cookies para publicidade comportamental pode ser considerado "compartilhamento" pela lei da Califórnia; você pode recusar esse compartilhamento negando o rastreamento no aviso de ATT, pelas preferências de cookies do site ou pelos ajustes do dispositivo (seção 4.6).
+**Usuários nos Estados Unidos (incluindo a Califórnia, CCPA/CPRA)**: você pode saber quais dados coletamos, pedir acesso, correção e exclusão, e não será discriminado por exercer esses direitos. Não vendemos dados pessoais. O uso de identificadores e cookies para publicidade comportamental pode ser considerado "compartilhamento" pela lei da Califórnia; você pode recusar esse compartilhamento negando o rastreamento no aviso de ATT ou pelos ajustes do dispositivo (seção 4.6).
 
 **Como exercer**: escreva para dev@landstudio.io. Respondemos em até 15 dias, ou no prazo exigido pela lei aplicável.
 
