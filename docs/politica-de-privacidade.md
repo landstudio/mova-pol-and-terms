@@ -1,6 +1,6 @@
 # Política de Privacidade — Mova
 
-*Última atualização: 13 de novembro de 2026*
+*Última atualização: 12 de dezembro de 2026*
 
 ## 1. Quem somos e definições
 
@@ -48,14 +48,9 @@ Esses dados são coletados apenas com o seu **consentimento específico** (art. 
 
 Usamos a ferramenta de análise de produto **PostHog** para entender esses dados e melhorar o Mova. Os eventos enviados ao PostHog podem ser associados ao identificador interno da sua conta, para entendermos a jornada no app, mas **o PostHog não recebe dados de saúde, medidas corporais, objetivos nem fotos**, e os dados dele não são usados para publicidade nem compartilhados com parceiros de publicidade.
 
-### 2.3.1 Gravação de sessão (Session Replay)
+### 2.3.1 Gravação de sessão
 
-Para encontrar erros e entender onde a experiência pode melhorar, o PostHog pode gravar uma reprodução visual de parte das sessões no app e no site: as telas exibidas, toques, rolagens e a navegação entre telas.
-
-- **Campos de texto, dados de saúde, medidas corporais, fotos do corpo e telas de pagamento são mascarados** antes de sair do seu dispositivo e não aparecem nas gravações.
-- As gravações são acessadas apenas pela equipe do Mova, para suporte, correção de erros e melhoria do produto. Não são usadas para publicidade nem compartilhadas com parceiros de publicidade.
-- As gravações ficam guardadas por até 30 dias e depois são apagadas automaticamente.
-- No site, para usuários da UE/EEE e do Reino Unido, a gravação só é ativada se você aceitar cookies de análise. No app, você pode desativá-la a qualquer momento em Perfil > Configurações > Privacidade > **Gravação de sessão**.
+O Mova **não grava sessões** (reproduções visuais das telas, toques e rolagens) no app nem no site. Se isso mudar, esta Política será atualizada antes, e campos de texto, dados de saúde, medidas corporais, fotos do corpo e telas de pagamento continuarão fora de qualquer gravação.
 
 ### 2.4 Identificadores e informações do dispositivo
 
@@ -145,7 +140,7 @@ Para usuários em estados americanos com leis de privacidade específicas (como 
 | Tipo | Ferramenta | Para que serve | Precisa de consentimento |
 | --- | --- | --- | --- |
 | Essenciais | Mova (Vercel, Supabase) | Login, segurança e funcionamento do site | Não |
-| Análise | PostHog | Entender como as pessoas usam o site, gravar sessões (com dados sensíveis mascarados) e melhorar páginas | Sim, na UE/EEE e no Reino Unido |
+| Análise | PostHog | Entender como as pessoas usam o site e melhorar páginas | Sim, na UE/EEE e no Reino Unido |
 | Publicidade | Pixel da Meta | Medir e otimizar anúncios do Mova | Sim |
 
 Na União Europeia, no Espaço Econômico Europeu e no Reino Unido, cookies de análise e publicidade só são ativados depois que você aceita no aviso de cookies. Você pode mudar sua escolha a qualquer momento pelo link "Preferências de cookies" no rodapé do site ou apagar cookies nas configurações do navegador.
@@ -157,7 +152,7 @@ Na União Europeia, no Espaço Econômico Europeu e no Reino Unido, cookies de a
 | Dados de saúde, fotos do corpo e análise por IA | Consentimento específico e destacado (LGPD art. 11, I; GDPR art. 9º, 2, a) |
 | Rastreamento, compartilhamento do IDFA e cookies de publicidade | Consentimento, pelo aviso de ATT ou de cookies (LGPD art. 7º, I; GDPR art. 6º, 1, a) |
 | Conta, treinos e assinaturas | Execução de contrato (LGPD art. 7º, V; GDPR art. 6º, 1, b) |
-| Análise de uso e gravação de sessão no app (PostHog), mensuração agregada de anúncios, segurança e prevenção de fraude | Legítimo interesse (LGPD art. 7º, IX; GDPR art. 6º, 1, f), com opção de desativar a gravação de sessão no app |
+| Análise de uso no app (PostHog), mensuração agregada de anúncios, segurança e prevenção de fraude | Legítimo interesse (LGPD art. 7º, IX; GDPR art. 6º, 1, f) |
 | Cookies de análise no site para usuários da UE/EEE e Reino Unido | Consentimento (GDPR art. 6º, 1, a; Diretiva ePrivacy) |
 | Marketing por e-mail ou notificação | Consentimento ou legítimo interesse, sempre com opção de cancelar |
 | Registros fiscais e cumprimento de ordens | Obrigação legal (LGPD art. 7º, II; GDPR art. 6º, 1, c) |
@@ -173,7 +168,7 @@ Compartilhamos dados apenas com prestadores de serviços necessários para opera
 | Supabase | Banco de dados, autenticação e armazenamento de arquivos | Dados da conta, dados de saúde, fotos, treinos |
 | Vercel | Hospedagem do site e de serviços web | Dados técnicos de acesso |
 | Expo (EAS) | Distribuição de atualizações do app | Dados técnicos do dispositivo e versão do app |
-| PostHog | Análise de uso do produto, diagnóstico e gravação de sessão | Eventos de uso, gravações de tela com dados sensíveis mascarados, identificador interno da conta, dados do dispositivo, IP e país aproximado; nunca dados de saúde ou fotos |
+| PostHog | Análise de uso do produto e diagnóstico | Eventos de uso, identificador interno da conta, dados do dispositivo, IP e país aproximado; nunca dados de saúde ou fotos |
 | Apple e Google | Lojas de apps, pagamentos, login, notificações e SKAdNetwork | Dados de compra, identificadores, dados técnicos |
 | RevenueCat | Gestão de assinaturas e testes grátis | Identificador da conta, dados de compra, IDFV, dados do dispositivo |
 | Stripe | Pagamentos fora das lojas de apps | Dados de pagamento e cobrança |
@@ -195,7 +190,6 @@ Nunca compartilhamos dados de saúde, fotos ou medidas corporais com parceiros d
 
 - Dados da conta, de saúde, fotos e treinos: enquanto sua conta estiver ativa. Ao excluir a conta, são apagados em até 30 dias, salvo obrigação legal de guarda.
 - Dados de uso, diagnóstico e identificadores do dispositivo (incluindo os eventos do PostHog): por até 24 meses, ou menos quando não forem mais necessários.
-- Gravações de sessão: por até 30 dias.
 - Registros de compras e dados fiscais: pelo prazo exigido pela legislação.
 - O histórico de treinos de um aluno é preservado mesmo que o treinador edite ou exclua um plano.
 
