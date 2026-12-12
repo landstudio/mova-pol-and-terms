@@ -224,5 +224,5 @@ Algunos proveedores (como Supabase, Vercel, Expo, PostHog, Apple, Google, Revenu
 **Contacto y delegado de protección de datos (DPO)**
 
 - Responsable: LAND TECNOLOGIA LTDA, CNPJ 63.113.843/0001-14
-- Delegado: Dhiego, dev@landstudio.io
+- Delegado: LAND TECNOLOGIA LTDA, dev@landstudio.io
 - Sitio web: movaclub.app

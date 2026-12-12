@@ -222,5 +222,5 @@ Alguns prestadores (como Supabase, Vercel, Expo, PostHog, Apple, Google, Revenue
 **Contato e encarregado de dados (DPO)**
 
 - Controladora: LAND TECNOLOGIA LTDA, CNPJ 63.113.843/0001-14
-- Encarregado: Dhiego, dev@landstudio.io
+- Encarregado: LAND TECNOLOGIA LTDA, dev@landstudio.io
 - Site: movaclub.app

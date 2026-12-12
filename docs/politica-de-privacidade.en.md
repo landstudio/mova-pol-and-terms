@@ -224,5 +224,5 @@ Some providers (such as Supabase, Vercel, Expo, PostHog, Apple, Google, RevenueC
 **Contact and Data Protection Officer (DPO)**
 
 - Controller: LAND TECNOLOGIA LTDA, CNPJ 63.113.843/0001-14
-- Data Protection Officer: Dhiego, dev@landstudio.io
+- Data Protection Officer: LAND TECNOLOGIA LTDA, dev@landstudio.io
 - Website: movaclub.app
