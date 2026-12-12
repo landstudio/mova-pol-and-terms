@@ -1,6 +1,6 @@
 # Exclusão de Conta e Dados
 
-**Última atualização: 3 de novembro de 2026**
+**Última atualização: 12 de dezembro de 2026**
 
 Esta página explica como excluir a sua conta e os seus dados no **Mova**, aplicativo da **LAND TECNOLOGIA LTDA**.
 
@@ -14,7 +14,7 @@ Abra o Mova e vá em **Perfil → Configurações → Deletar conta**. Confirme 
 
 ### Sem o aplicativo instalado
 
-Envie um e-mail para **dev@landstudio.io**, a partir do mesmo endereço da conta Google que você usa para entrar no app, pedindo a exclusão da conta. Processamos o pedido manualmente o quanto antes.
+Envie um e-mail para **dev@landstudio.io** pedindo a exclusão da conta, de preferência a partir do endereço da conta Google ou Apple que você usa para entrar no app. Se você entra com a Apple e escolheu ocultar o seu e-mail, ou não tem mais acesso a esse endereço, escreva de qualquer endereço com o nome da sua conta: vamos confirmar que a conta é sua antes de excluir. Atendemos o pedido em até 15 dias.
 
 ## O que é excluído
 
@@ -36,6 +36,7 @@ Não precisa excluir a conta para apagar as fotos: na aba **Scanner**, abra um e
 
 - **Personal trainer:** se você estava vinculado a um personal trainer, o vínculo é marcado como inativo e desligado da sua identidade. Comentários de treino que você já tinha enviado a ele continuam na conta dele, sem ligação com o seu perfil.
 - **Assinatura:** a Apple, o Google e a RevenueCat (que gerencia as assinaturas para nós) guardam o histórico de compras pelo prazo das obrigações fiscais e das regras delas.
+- **Dados de uso:** os eventos de uso do app no PostHog, ligados a um identificador interno e sem dados de saúde nem fotos, ficam pelo prazo da Política de Privacidade (até 24 meses). Se quiser apagá-los antes, peça por e-mail.
 - **Obrigações legais:** registros que a lei manda guardar, como os registros de acesso (6 meses, Marco Civil da Internet), ficam pelo prazo legal.
 - **Cópias de segurança:** backups da infraestrutura podem durar um curto período adicional até serem descartados no ciclo normal de rotação, sem nenhum uso nesse intervalo.
 

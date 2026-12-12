@@ -10,7 +10,7 @@ Esta Política de privacidad explica cómo **Mova** (la aplicación "Mova: Trein
 
 Mova está gestionada por **LAND TECNOLOGIA LTDA**, CNPJ (número de registro de empresa en Brasil) 63.113.843/0001-14, con sede en Rua Rio Grande do Norte, nº 1435, Sala 708, barrio Savassi, Belo Horizonte – MG, Brasil, CEP 30.130-138, que actúa como **responsable del tratamiento** de tus datos personales según la Ley General de Protección de Datos de Brasil (Ley n.º 13.709/2018 – LGPD) y, cuando corresponda, el Reglamento General de Protección de Datos de la Unión Europea (RGPD).
 
-Al usar Mova, declaras haber leído esta Política. Cuando el tratamiento dependa de tu consentimiento, se te pedirá por separado, dentro de la aplicación o del sitio web.
+Al usar Mova, declaras haber leído esta Política. Cuando el tratamiento dependa de tu consentimiento, se te pedirá por separado, dentro de la aplicación.
 
 **Definiciones**
 
@@ -29,7 +29,6 @@ Al usar Mova, declaras haber leído esta Política. Cuando el tratamiento depend
 ### 2.1 Datos que nos facilitas
 
 - Nombre, correo electrónico, teléfono y foto de perfil.
-- Para entrenadores: nombre comercial y datos profesionales indicados en el registro.
 - Mensajes que envías a nuestro soporte.
 
 ### 2.2 Datos de salud y forma física (datos sensibles)
@@ -44,7 +43,7 @@ Estos datos se recogen solo con tu **consentimiento específico** (art. 11, I, d
 
 - Interacciones con la aplicación: pantallas visitadas, botones y funciones usados, duración y frecuencia de las sesiones, pasos del registro inicial completados.
 - Eventos: instalación, primera apertura, registro completado, registro inicial completado, visualización de la pantalla de suscripción, inicio de prueba gratuita, suscripción, renovación y cancelación.
-- Datos de diagnóstico: registros de fallos (crashes), rendimiento y errores.
+- Datos de diagnóstico: errores en operaciones de la aplicación, como el inicio de sesión, el envío de fotos y la generación del entreno.
 - Fecha y hora de acceso.
 
 Usamos la herramienta de análisis de producto **PostHog** para entender estos datos y mejorar Mova. Los eventos enviados a PostHog pueden asociarse al identificador interno de tu cuenta, para entender tu recorrido en la aplicación, pero **PostHog no recibe datos de salud, medidas corporales, objetivos ni fotos**, y sus datos no se usan para publicidad ni se comparten con socios de publicidad.
@@ -57,26 +56,34 @@ Mova **no graba sesiones** (reproducciones visuales de las pantallas, toques y d
 
 - **IDFV** (identificador de proveedor de Apple) e identificadores generados por la propia aplicación.
 - **IDFA** (identificador de publicidad de Apple), **solo si autorizas** el rastreo en el aviso de ATT.
+- **ID de publicidad de Android** (Google), recogido por el SDK de Meta, salvo que lo hayas eliminado en los ajustes del dispositivo (sección 4.6).
+- Token de notificaciones push del dispositivo, si permites las notificaciones.
 - Modelo del dispositivo, sistema operativo y versión, idioma, zona horaria y versión de la aplicación.
 - Dirección IP y el país o la región aproximados que se deducen de ella. No recogemos tu ubicación precisa (GPS).
 
 ### 2.5 Datos de compras y suscripciones
 
 - Las suscripciones hechas en la aplicación las procesa **Apple (App Store)** o **Google Play**. Solo recibimos información de la transacción: identificador de la compra, producto, precio, moneda, fecha y estado de la prueba y de la suscripción.
-- Los pagos hechos fuera de las tiendas de aplicaciones (por ejemplo, en el sitio web) los procesa **Stripe**.
 - **No recibimos ni guardamos los datos completos de tu tarjeta.**
 
 ### 2.6 Inicio de sesión con terceros
 
 Si entras con Google o Apple, recibimos tu nombre, correo y un identificador de la cuenta, según los permisos que concedas en esos servicios. Si usas "Ocultar mi correo electrónico" de Apple, solo recibimos el correo de reenvío.
 
-### 2.7 Análisis de fotos por inteligencia artificial
+### 2.7 Inteligencia artificial: cuestionario, fotos y entrenos
 
-Cuando usas el análisis corporal, las fotos que envías y la información de tu perfil (como objetivo, rutina, peso y altura) se envían a nuestro proveedor de inteligencia artificial, **Anthropic, PBC** (modelo Claude), solo para generar tu evaluación y tu plan de entreno.
+Tu plan de entreno lo genera nuestro proveedor de inteligencia artificial, **Anthropic, PBC** (modelo Claude). Para generar y ajustar el plan, le enviamos:
 
-- Te pedimos permiso explícito en la aplicación antes del primer envío.
-- El proveedor actúa como encargado del tratamiento, bajo contrato, y no puede usar tus fotos para entrenar modelos propios ni para ninguna otra finalidad.
-- Puedes usar Mova sin el análisis por foto, rellenando tus datos manualmente.
+- tus respuestas al cuestionario inicial y a los ajustes de entreno, **incluidas las de salud** (cribado de salud, dolores, lesiones, embarazo y posparto);
+- datos del perfil, como edad, sexo, peso, altura, objetivo y rutina;
+- tu historial de cargas y repeticiones;
+- las fotos del escaneo corporal, si las envías. Las fotos también se revisan con IA antes de generar el plan, para comprobar que sirven para el escaneo.
+
+No enviamos tu nombre, correo electrónico ni teléfono.
+
+- Te pedimos permiso explícito en la aplicación antes del primer envío de los datos de salud y, por separado, de las fotos.
+- El proveedor actúa como encargado del tratamiento, bajo contrato, y no puede usar estos datos para entrenar modelos propios ni para ninguna otra finalidad.
+- Las fotos son opcionales: sin ellas, el plan se crea solo con tus respuestas.
 - Puedes borrar tus fotos en cualquier momento en la aplicación.
 
 ## 3. Cómo usamos tus datos
@@ -93,13 +100,14 @@ No vendemos tus datos personales. No tomamos decisiones exclusivamente automatiz
 
 ## 4. Publicidad, medición y rastreo
 
-Anunciamos Mova en plataformas como Facebook e Instagram. Para saber qué anuncios funcionan, usamos el **SDK de Meta** en la aplicación (Meta Platforms, Inc. y Meta Platforms Ireland Ltd.).
+Anunciamos Mova en plataformas como Facebook e Instagram. Para saber qué anuncios funcionan, usamos el **SDK de Meta** en la aplicación, en iPhone y Android (Meta Platforms, Inc. y Meta Platforms Ireland Ltd.).
 
 ### 4.1 Qué recibe Meta
 
 - Eventos de la aplicación: instalación, apertura, registro completado, registro inicial completado, inicio de prueba gratuita, suscripciones y compras (importe y moneda).
 - Información del dispositivo: modelo, sistema operativo, idioma, versión de la aplicación, dirección IP e IDFV.
 - IDFA, **solo si autorizas** el rastreo en el aviso de ATT.
+- En Android, el ID de publicidad de Google, salvo que lo hayas eliminado en los ajustes del dispositivo.
 
 Meta **no recibe** tus datos de salud, fotos, medidas corporales, objetivos, entrenos, nombre, correo ni teléfono.
 
@@ -112,6 +120,8 @@ Meta **no recibe** tus datos de salud, fotos, medidas corporales, objetivos, ent
 Meta también trata estos datos según su propia Política de privacidad (facebook.com/privacy/policy).
 
 ### 4.3 Tu elección en la aplicación: Transparencia en el rastreo de apps (ATT)
+
+En Android no existe este aviso: el control es el ID de publicidad en los ajustes del dispositivo (sección 4.6).
 
 En el iPhone y el iPad, te pedimos permiso antes de cualquier rastreo, mediante el aviso estándar de Apple.
 
@@ -146,7 +156,7 @@ El sitio web movaclub.app, donde se publican estos documentos, no usa cookies ni
 | Datos de salud, fotos del cuerpo y análisis por IA | Consentimiento específico y destacado (LGPD art. 11, I; RGPD art. 9.2.a) |
 | Rastreo y compartición del IDFA | Consentimiento, mediante el aviso de ATT (LGPD art. 7, I; RGPD art. 6.1.a) |
 | Cuenta, entrenos y suscripciones | Ejecución de un contrato (LGPD art. 7, V; RGPD art. 6.1.b) |
-| Análisis de uso en la aplicación (PostHog), medición agregada de anuncios, seguridad y prevención del fraude | Interés legítimo (LGPD art. 7, IX; RGPD art. 6.1.f) |
+| Análisis de uso en la aplicación (PostHog), medición de anuncios (incluido el ID de publicidad de Android), seguridad y prevención del fraude | Interés legítimo (LGPD art. 7, IX; RGPD art. 6.1.f) |
 | Marketing por correo o notificación | Consentimiento o interés legítimo, siempre con opción de darse de baja |
 | Registros fiscales y cumplimiento de órdenes | Obligación legal (LGPD art. 7, II; RGPD art. 6.1.c) |
 
@@ -158,15 +168,14 @@ Solo compartimos datos con los proveedores de servicios necesarios para hacer fu
 
 | Proveedor | Finalidad | Datos implicados |
 | --- | --- | --- |
-| Supabase | Base de datos, autenticación y almacenamiento de archivos | Datos de la cuenta, datos de salud, fotos, entrenos |
-| Vercel | Alojamiento del sitio web y de servicios web | Datos técnicos de acceso |
-| Expo (EAS) | Distribución de actualizaciones de la aplicación | Datos técnicos del dispositivo y versión de la aplicación |
+| Supabase | Base de datos, autenticación, almacenamiento de archivos y funciones del servidor | Datos de la cuenta, datos de salud, fotos, entrenos |
+| Vercel | Alojamiento del sitio web | Datos técnicos de acceso |
+| Expo (EAS) | Actualizaciones de la aplicación y envío de notificaciones push | Datos técnicos del dispositivo, versión de la aplicación, token de notificación y el texto de la notificación |
 | PostHog | Análisis de uso del producto y diagnóstico | Eventos de uso, identificador interno de la cuenta, datos del dispositivo, IP y país aproximado; nunca datos de salud ni fotos |
 | Apple y Google | Tiendas de aplicaciones, pagos, inicio de sesión, notificaciones y SKAdNetwork | Datos de compra, identificadores, datos técnicos |
 | RevenueCat | Gestión de suscripciones y pruebas gratuitas | Identificador de la cuenta, datos de compra, IDFV, datos del dispositivo |
-| Stripe | Pagos fuera de las tiendas de aplicaciones | Datos de pago y facturación |
-| Meta Platforms | Medición y optimización de anuncios (sección 4) | Eventos de la aplicación, datos del dispositivo, IDFV e IDFA (si se autoriza) |
-| Anthropic (Claude) | Análisis de fotos y generación de entrenos (sección 2.7) | Fotos del cuerpo y datos del perfil, solo con tu permiso |
+| Meta Platforms | Medición y optimización de anuncios (sección 4) | Eventos de la aplicación, datos del dispositivo, IDFV, IDFA (si se autoriza) e ID de publicidad de Android |
+| Anthropic (Claude) | Generación de entrenos y revisión de las fotos (sección 2.7) | Respuestas del cuestionario (incluidas las de salud), datos del perfil, historial de cargas y fotos del cuerpo, solo con tu permiso |
 
 También podemos compartir datos:
 
@@ -181,14 +190,14 @@ Nunca compartimos datos de salud, fotos ni medidas corporales con socios de publ
 
 **Conservación**
 
-- Datos de la cuenta, de salud, fotos y entrenos: mientras tu cuenta esté activa. Al eliminar la cuenta, se borran en un plazo máximo de 30 días, salvo obligación legal de conservarlos.
+- Datos de la cuenta, de salud, fotos y entrenos: mientras tu cuenta esté activa. Al eliminar la cuenta en la aplicación, se borran de inmediato; las solicitudes por correo se atienden en un plazo máximo de 15 días. Las copias de seguridad de la infraestructura pueden durar un breve periodo adicional hasta descartarse. Se conserva lo que la ley obligue a guardar.
 - Datos de uso, diagnóstico e identificadores del dispositivo (incluidos los eventos de PostHog): durante un máximo de 24 meses, o menos cuando ya no sean necesarios.
 - Registros de compras y datos fiscales: durante el plazo que exija la legislación.
-- El historial de entrenos de un alumno se conserva aunque el entrenador edite o elimine un plan.
+- Cuando tu plan de entreno se sustituye, se conserva el historial de entrenos completados.
 
 **Transferencia internacional**
 
-Algunos proveedores (como Supabase, Vercel, PostHog, Apple, Google, RevenueCat, Stripe, Meta y el proveedor de IA) pueden guardar o tratar datos fuera de Brasil, incluidos Estados Unidos y la Unión Europea. Estas transferencias siguen el art. 33 de la LGPD y el capítulo V del RGPD, con cláusulas contractuales tipo u otras garantías adecuadas.
+Algunos proveedores (como Supabase, Vercel, Expo, PostHog, Apple, Google, RevenueCat, Meta y el proveedor de IA) pueden guardar o tratar datos fuera de Brasil, incluidos Estados Unidos y la Unión Europea. Estas transferencias siguen el art. 33 de la LGPD y el capítulo V del RGPD, con cláusulas contractuales tipo u otras garantías adecuadas.
 
 ## 9. Tus derechos y eliminación de la cuenta
 
@@ -200,7 +209,7 @@ Algunos proveedores (como Supabase, Vercel, PostHog, Apple, Google, RevenueCat, 
 
 **Cómo ejercerlos**: escribe a dev@landstudio.io. Respondemos en un plazo máximo de 15 días, o en el que exija la ley aplicable.
 
-**Eliminar tu cuenta**: en la aplicación, ve a Perfil > Ajustes > **Eliminar cuenta**, o pídelo por correo. La eliminación borra tus datos de nuestros sistemas y pedimos la eliminación a nuestros encargados (como PostHog y RevenueCat), salvo lo que la ley nos obligue a conservar. Los datos ya agregados y anonimizados por los socios de medición no permiten identificarte. Las suscripciones de App Store o Google Play deben cancelarse en las tiendas; eliminar la cuenta no cancela el cobro automáticamente.
+**Eliminar tu cuenta**: en la aplicación, ve a Perfil > Ajustes > **Eliminar cuenta**, o pídelo por correo. La eliminación borra tus datos de nuestros sistemas, salvo lo que la ley nos obligue a conservar. Los eventos de uso en PostHog no se borran automáticamente: se conservan durante el plazo de la sección 8, vinculados a un identificador interno, y pueden borrarse antes si lo pides por correo. El historial de compras queda en Apple, Google y RevenueCat durante el plazo de las obligaciones fiscales. Los datos ya agregados y anonimizados por los socios de medición no permiten identificarte. Las suscripciones de App Store o Google Play deben cancelarse en las tiendas; eliminar la cuenta no cancela el cobro automáticamente.
 
 ## 10. Seguridad, menores, cambios y contacto
 
