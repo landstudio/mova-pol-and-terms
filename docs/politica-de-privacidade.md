@@ -1,6 +1,6 @@
 # Política de Privacidade — Mova
 
-*Última atualização: 12 de dezembro de 2026*
+*Última atualização: 18 de dezembro de 2026*
 
 ## 1. Quem somos e definições
 
@@ -36,6 +36,16 @@ Ao usar o Mova, você declara ter lido esta Política. Quando o tratamento depen
 - Histórico de treinos, execuções e evolução.
 
 Esses dados são coletados apenas com o seu **consentimento específico** (art. 11, I, da LGPD e art. 9º, 2, a, do GDPR) e usados somente para montar e acompanhar seus treinos. **Dados de saúde, fotos do corpo e dados de condicionamento físico nunca são usados para publicidade, nunca são compartilhados com parceiros de publicidade, mensuração ou análise de uso, e nunca são usados para rastreamento.**
+
+### 2.2.1 App Saúde da Apple (HealthKit), só no iPhone
+
+Se você conectar o Mova ao app Saúde, lemos as suas **calorias ativas**, registradas pelo iPhone ou pelo relógio, para mostrar quanto você gasta por dia no seu perfil e no resumo do mês.
+
+- A conexão é opcional e depende da sua permissão no aviso da Apple. Sem ela, o app funciona normalmente.
+- O Mova só lê esse dado: não grava nada no app Saúde.
+- **As calorias lidas ficam no seu iPhone.** Não são enviadas aos nossos servidores nem compartilhadas com terceiros, inclusive a Anthropic, o PostHog e a Meta, e não são usadas para publicidade.
+- Registramos apenas se você tocou em conectar e se a conexão foi concluída, como dado de uso (seção 2.3).
+- Para retirar a permissão: Ajustes > Saúde > Acesso a Dados e Dispositivos > Mova.
 
 ### 2.3 Dados de uso (coletados automaticamente)
 
