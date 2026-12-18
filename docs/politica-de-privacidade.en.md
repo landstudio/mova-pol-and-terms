@@ -1,6 +1,6 @@
 # Privacy Policy — Mova
 
-*Last updated: December 12, 2026*
+*Last updated: December 18, 2026*
 
 > This is a translation provided for convenience. If there is any difference between versions, the Portuguese version prevails.
 
@@ -38,6 +38,16 @@ By using Mova, you confirm that you have read this Policy. When processing depen
 - Workout history, sessions completed and progress.
 
 This data is collected only with your **specific consent** (art. 11, I, of the LGPD and art. 9(2)(a) of the GDPR) and used solely to build and track your workouts. **Health data, body photos and fitness data are never used for advertising, never shared with advertising, measurement or usage analytics partners, and never used for tracking.**
+
+### 2.2.1 Apple's Health app (HealthKit), iPhone only
+
+If you connect Mova to the Health app, we read your **active calories**, recorded by your iPhone or watch, to show how much you burn per day in your profile and in your monthly recap.
+
+- Connecting is optional and depends on your permission in Apple's prompt. Without it, the app works normally.
+- Mova only reads this data: it does not write anything to the Health app.
+- **The calories we read stay on your iPhone.** They are not sent to our servers or shared with third parties, including Anthropic, PostHog and Meta, and are not used for advertising.
+- We only record whether you tapped to connect and whether the connection was completed, as usage data (section 2.3).
+- To withdraw permission: Settings > Health > Data Access & Devices > Mova.
 
 ### 2.3 Usage data (collected automatically)
 
