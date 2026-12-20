@@ -1,6 +1,6 @@
 # Política de Privacidade — Mova
 
-*Última atualização: 18 de dezembro de 2026*
+*Última atualização: 20 de dezembro de 2026*
 
 ## 1. Quem somos e definições
 
@@ -46,6 +46,17 @@ Se você conectar o Mova ao app Saúde, lemos as suas **calorias ativas**, regis
 - **As calorias lidas ficam no seu iPhone.** Não são enviadas aos nossos servidores nem compartilhadas com terceiros, inclusive a Anthropic, o PostHog e a Meta, e não são usadas para publicidade.
 - Registramos apenas se você tocou em conectar e se a conexão foi concluída, como dado de uso (seção 2.3).
 - Para retirar a permissão: Ajustes > Saúde > Acesso a Dados e Dispositivos > Mova.
+
+### 2.2.2 Health Connect, só no Android
+
+Se você conectar o Mova ao Health Connect, do Google, lemos as suas **calorias ativas**, registradas pelo celular, pelo relógio ou por outros apps, para mostrar quanto você gasta por dia no seu perfil e no resumo do mês.
+
+- A conexão é opcional e depende da sua permissão na tela do Health Connect. Sem ela, o app funciona normalmente.
+- O Mova só lê esse dado: não grava nada no Health Connect.
+- **As calorias lidas ficam no seu celular.** Não são enviadas aos nossos servidores, vendidas nem compartilhadas com terceiros, inclusive a Anthropic, o PostHog e a Meta, e não são usadas para publicidade.
+- Registramos apenas se você tocou em conectar e se a conexão foi concluída, como dado de uso (seção 2.3).
+- Para retirar a permissão: no Mova, em Configurações > Health Connect, ou direto no Health Connect, nas permissões de apps.
+- O uso das informações recebidas do Health Connect segue a Política de Permissões do Health Connect, inclusive os requisitos de Uso Limitado.
 
 ### 2.3 Dados de uso (coletados automaticamente)
 
