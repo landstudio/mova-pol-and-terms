@@ -12,6 +12,7 @@ import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { marked } from "marked";
+import { linksPage } from "./links.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
@@ -175,4 +176,7 @@ ${PAGES.map((p) => `  <li><a href="${path(p)}">${p.title.pt}</a></li>`).join("\n
   }),
 );
 
-console.log(`dist/: ${PAGES.map((p) => p.out).join(", ")}, index.html, 404.html`);
+// Bio do Instagram: /links
+writeFileSync(join(dist, "links.html"), linksPage(LANG_SCRIPT));
+
+console.log(`dist/: ${PAGES.map((p) => p.out).join(", ")}, links.html, index.html, 404.html`);
