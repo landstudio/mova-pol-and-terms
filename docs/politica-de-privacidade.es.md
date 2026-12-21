@@ -1,6 +1,6 @@
 # Política de privacidad — Mova
 
-*Última actualización: 20 de diciembre de 2026*
+*Última actualización: 21 de diciembre de 2026*
 
 > Esta es una traducción ofrecida por comodidad. Si hay alguna diferencia entre versiones, prevalece la versión en portugués.
 
@@ -63,6 +63,8 @@ Si conectas Mova con Health Connect, de Google, leemos tus **calorías activas**
 ### 2.3 Datos de uso (recogidos automáticamente)
 
 - Interacciones con la aplicación: pantallas visitadas, botones y funciones usados, duración y frecuencia de las sesiones, pasos del registro inicial completados.
+- Respuestas de opción múltiple del registro inicial que no son de salud ni objetivos, como dónde entrenas, cuántos días por semana y tu sexo.
+- Comentarios opcionales: el motivo que eliges al abandonar una compra o al decirnos si te está gustando Mova y, si usas "Otro motivo", el texto que escribas. No escribas datos de salud en ese campo.
 - Eventos: instalación, primera apertura, registro completado, registro inicial completado, visualización de la pantalla de suscripción, inicio de prueba gratuita, suscripción, renovación y cancelación.
 - Datos de diagnóstico: errores en operaciones de la aplicación, como el inicio de sesión, el envío de fotos y la generación del entreno.
 - Fecha y hora de acceso.
@@ -200,7 +202,6 @@ Solo compartimos datos con los proveedores de servicios necesarios para hacer fu
 
 También podemos compartir datos:
 
-- **Entre entrenador y alumno**, cuando te vinculas a un entrenador en Mova.
 - **En operaciones societarias**, como fusión, adquisición o venta de activos, manteniendo las garantías de esta Política.
 - **Con autoridades**, cuando lo exija la ley o una orden judicial.
 - **Con tu autorización**, en cualquier otro caso.
