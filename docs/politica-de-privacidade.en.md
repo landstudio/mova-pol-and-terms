@@ -1,6 +1,6 @@
 # Privacy Policy — Mova
 
-*Last updated: December 20, 2026*
+*Last updated: December 21, 2026*
 
 > This is a translation provided for convenience. If there is any difference between versions, the Portuguese version prevails.
 
@@ -63,6 +63,8 @@ If you connect Mova to Google's Health Connect, we read your **active calories**
 ### 2.3 Usage data (collected automatically)
 
 - Interactions with the app: screens visited, buttons and features used, session length and frequency, onboarding steps completed.
+- Multiple-choice onboarding answers that are not about health or goals, such as where you train, how many days a week and your sex.
+- Optional feedback: the reason you pick when you back out of a purchase or tell us whether you are enjoying Mova and, if you use "Other reason", the text you write. Do not write health data in that field.
 - Events: install, first open, sign-up completed, onboarding completed, paywall viewed, free trial started, subscription, renewal and cancellation.
 - Diagnostic data: errors in app operations, such as sign-in, photo uploads and workout generation.
 - Date and time of access.
@@ -200,7 +202,6 @@ We share data only with service providers needed to operate Mova, under contract
 
 We may also share data:
 
-- **Between trainer and student**, when you link to a trainer in Mova.
 - **In corporate transactions**, such as a merger, acquisition or sale of assets, with the safeguards of this Policy maintained.
 - **With authorities**, when required by law or court order.
 - **With your authorization**, in any other case.
