@@ -67,22 +67,10 @@ body.links {
   display: block;
 }
 
-.social {
-  margin-top: 1.5rem;
-  color: #fff;
-  display: inline-flex;
-  padding: 0.25rem;
-  border-radius: 0.75rem;
-}
-
-.social svg {
-  width: 2rem;
-  height: 2rem;
-}
 
 .stores {
   width: 100%;
-  margin-top: 2.25rem;
+  margin-top: 2.5rem;
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -112,8 +100,7 @@ body.links {
   transform: scale(0.98);
 }
 
-.store:focus-visible,
-.social:focus-visible {
+.store:focus-visible {
   outline: 2px solid #a1fe1d;
   outline-offset: 3px;
 }

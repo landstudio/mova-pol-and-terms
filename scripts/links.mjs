@@ -10,24 +10,23 @@ const icons = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url
 // Sem país (/es/, /br/) nem idioma (?l=, &hl=) nos links: cada loja abre na região e no idioma de quem toca.
 export const APP_STORE_URL = "https://apps.apple.com/app/mova-treino-e-emagrecimento/id6775570877";
 export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=io.landstudio.mova";
-export const INSTAGRAM_URL = "https://www.instagram.com/movaclub.app/";
 
 const TEXT = {
   pt: {
     title: "Mova | Treino e Emagrecimento",
-    bio: ["📱 Seu app de treinos personalizados", "💪 Nunca mais fique perdido na academia", "🔥 Treinos feitos para o seu corpo e rotina", "Baixe e crie seu treino ⬇️"],
+    bio: ["📱 Seu app de treinos personalizados", "💪 Nunca mais fique perdido na academia", "🔥 Treinos feitos para o seu corpo e rotina", "⬇️Baixe e crie seu treino ⬇️"],
     ios: "Mova para iPhone",
     android: "Mova para Android",
   },
   en: {
     title: "Mova | Workout & Weight Loss",
-    bio: ["📱 Your personalized workout app", "💪 Never feel lost at the gym again", "🔥 Workouts built for your body and routine", "Download and create your workout ⬇️"],
+    bio: ["📱 Your personalized workout app", "💪 Never feel lost at the gym again", "🔥 Workouts built for your body and routine", "⬇️Download and create your workout ⬇️"],
     ios: "Mova for iPhone",
     android: "Mova for Android",
   },
   es: {
     title: "Mova | Entreno y Pérdida de Peso",
-    bio: ["📱 Tu app de entrenos personalizados", "💪 No vuelvas a sentirte perdido en el gimnasio", "🔥 Entrenos hechos para tu cuerpo y tu rutina", "Descarga y crea tu entreno ⬇️"],
+    bio: ["📱 Tu app de entrenos personalizados", "💪 No vuelvas a sentirte perdido en el gimnasio", "🔥 Entrenos hechos para tu cuerpo y tu rutina", "⬇️Descarga y crea tu entreno ⬇️"],
     ios: "Mova para iPhone",
     android: "Mova para Android",
   },
@@ -43,7 +42,6 @@ const playIcon = `<svg viewBox="0 0 24 24" aria-hidden="true">
             <path fill="#F44336" d="M4 21.5 12 12l3.4 4.1z"/>
             <path fill="#FFC107" d="M15.4 7.9 21 11a1.15 1.15 0 0 1 0 2l-5.6 3.1L12 12z"/>
           </svg>`;
-const instagramIcon = `<svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="${icons.instagram}"/></svg>`;
 // Marca do Mova (o "m!" do ícone do app), em preto sobre o círculo verde
 const movaMark = `<svg viewBox="0 0 30 14" aria-hidden="true">${icons.mova.map((d) => `<path fill="#060606" d="${d}"/>`).join("")}</svg>`;
 
@@ -71,7 +69,6 @@ ${ids.map((id) => `    <meta name="title-${id}" content="${TEXT[id].title}" />`)
     <main>
       <div class="logo">${movaMark}</div>
       ${ids.map((id) => block(id, `<h1>${TEXT[id].title}</h1>\n        <p class="bio">${TEXT[id].bio.map((l) => `<span>${l}</span>`).join(" ")}</p>`)).join("\n      ")}
-      <a class="social" href="${INSTAGRAM_URL}" aria-label="Instagram" target="_blank" rel="noopener">${instagramIcon}</a>
       <nav class="stores">
         <a class="store" href="${APP_STORE_URL}" rel="noopener">
           <span class="badge badge-apple">${appleIcon}</span>
