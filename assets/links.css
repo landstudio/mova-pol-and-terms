@@ -117,18 +117,18 @@ body.links {
   color: #fff;
 }
 
-.badge-apple svg {
-  width: 1.6rem;
-  height: 1.6rem;
-  margin-top: -0.1rem;
+.badge-apple img {
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-top: -0.15rem;
 }
 
 .badge-play {
   background: #fff;
 }
 
-.badge-play svg {
-  width: 1.45rem;
-  height: 1.45rem;
+.badge-play img {
+  width: 1.9rem;
+  height: 1.9rem;
   margin-left: 0.15rem;
 }
