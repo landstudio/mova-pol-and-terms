@@ -177,6 +177,6 @@ ${PAGES.map((p) => `  <li><a href="${path(p)}">${p.title.pt}</a></li>`).join("\n
 );
 
 // Bio do Instagram: /links
-writeFileSync(join(dist, "links.html"), linksPage(LANG_SCRIPT));
+writeFileSync(join(dist, "links.html"), linksPage());
 
 console.log(`dist/: ${PAGES.map((p) => p.out).join(", ")}, links.html, index.html, 404.html`);

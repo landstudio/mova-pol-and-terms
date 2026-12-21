@@ -7,7 +7,7 @@ Documentos legais do Mova, servidos em `movaclub.app`:
 | `/politicas` | `docs/politica-de-privacidade.md` |
 | `/termos` | `docs/termos-de-servico.md` |
 | `/exclusao-de-dados` | `docs/exclusao-de-dados.md` |
-| `/links` | `scripts/links.mjs` + `assets/links.css` (bio do Instagram: links das lojas) |
+| `/links` | `scripts/links.mjs` + `assets/links.css` (bio do Instagram: links das lojas, só em português) |
 
 O app mobile, a App Store e a Google Play apontam para essas URLs. **Não renomeie
 os caminhos** (eles vêm do campo `out` em `scripts/build.mjs`).
