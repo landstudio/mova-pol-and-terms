@@ -12,7 +12,7 @@ export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=io.
 
 const TEXT = {
   title: "Mova | Treino e Emagrecimento",
-  bio: ["📱 Seu app de treinos personalizados", "💪 Nunca mais fique perdido na academia", "🔥 Treinos feitos para o seu corpo e rotina", "⬇️Baixe e crie seu treino ⬇️"],
+  bio: ["📱 Seu app de treinos personalizados", "💪 Nunca mais fique perdido na academia", "🔥 Treinos feitos para o seu corpo e rotina", "⬇️ Baixe e crie seu treino ⬇️"],
   ios: "Mova para iPhone",
   android: "Mova para Android",
 };
