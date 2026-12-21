@@ -17,14 +17,9 @@ const TEXT = {
   android: "Mova para Android",
 };
 
-const appleIcon = `<svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="${icons.apple}"/></svg>`;
-// Triângulo do Play nas 4 cores (desenho simplificado)
-const playIcon = `<svg viewBox="0 0 24 24" aria-hidden="true">
-            <path fill="#2196F3" d="M4 2.5v19l8-9.5z"/>
-            <path fill="#4CAF50" d="M4 2.5 12 12l3.4-4.1z"/>
-            <path fill="#F44336" d="M4 21.5 12 12l3.4 4.1z"/>
-            <path fill="#FFC107" d="M15.4 7.9 21 11a1.15 1.15 0 0 1 0 2l-5.6 3.1L12 12z"/>
-          </svg>`;
+// Ícones das lojas: assets/links/ (SVG Repo), o da Apple em branco pro fundo escuro
+const appleIcon = `<img src="/assets/links/apple.svg" alt="" width="28" height="28" />`;
+const playIcon = `<img src="/assets/links/google-play.svg" alt="" width="30" height="30" />`;
 // Marca do Mova (o "m!" do ícone do app), em preto sobre o círculo verde
 const movaMark = `<svg viewBox="0 0 30 14" aria-hidden="true">${icons.mova.map((d) => `<path fill="#060606" d="${d}"/>`).join("")}</svg>`;
 
